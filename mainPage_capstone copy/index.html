@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Document</title>
+
+  <!-- font awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+
+  <!-- ĐƯỜNG DẪN CSS ĐÃ ĐÚNG: ./css/index.css -->
+  <link rel="stylesheet" href="./css/index.css" />
+</head>
+<body>
+
+  <!---------- header--------- -->
+ <header class="header">
+  <div class="container">
+    <div class="logo">
+      <a href="#">
+        iSam
+        <span class="c1">S</span>
+        <span class="c2">t</span>
+        <span class="c3">o</span>
+        <span class="c4">r</span>
+        <span class="c5">e</span>
+      </a>
+    </div>
+    <div class="bar"><a href="#"><i class="fa-solid fa-bars"></i></a></div>
+    <nav class="menu">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Product</a>
+      <a href="#">Contact</a>
+
+      <a class="cart"  href="./cartPage.html">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <span class="count" id="count">0</span>
+      </a>
+    </nav>
+
+  </div>
+</header>
+<!---------- header--------- -->
+
+
+<main class="product">
+    <div class="container">
+        <h1>All Products</h1>
+        <div class="product__display" id="list__phone">
+
+            
+        </div>
+    </div>
+</main>
+
+<!-- cdn axios -->
+ <script src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.11.0/axios.min.js" integrity="sha512-h9644v03pHqrIHThkvXhB2PJ8zf5E9IyVnrSfZg8Yj8k4RsO4zldcQc4Bi9iVLUCCsqNY0b4WXVV4UB+wbWENA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+<!-- cdn axios -->
+
+  <script type="module" src="./src/render.js"></script>
+
+</body>
+</html>
